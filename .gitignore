@@ -1,45 +1,46 @@
-﻿# Default ignored files
-/shelf/
-/workspace.xml
+## Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+artifacts/
+publish/
 
-# Rider ignored files
-/.idea.SmartAiChat.iml
-/projectSettingsUpdater.xml
-/contentModel.xml
-/modules.xml
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+*.rsuser
 
-# Editor-based HTTP Client requests
-/httpRequests/
+## Logs
+logs/
+*.log
 
-# Datasource local storage ignored files
-/dataSources/
-/dataSources.local.xml
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
 
-# Ignore build and output directories
-/bin/
-/obj/
+## Test results
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
 
-# Dependency injection and DLL files
-*.dll
+## OS files
+.DS_Store
+Thumbs.db
 
-# Ignore AutoMapper and Azure related files
-AutoMapper.dll
-AutoMapper.Extensions.Microsoft.DependencyInjection.dll
-Azure.Core.dll
-Azure.Identity.dll
-
-# Ignore all Debug directories from tests
-**/Debug/
-/Debug/
-
-# Ignore specific test and external libraries
-Bcrypt.Net-Next.dll
-Carter.Analyzers.dll
-Carter.dll
-Castle.Core.dll
-
-# Ignore project configuration and cache files
-**/project.assets.json
-**/project.nuget.cache
-**/project.packagespec.json
-**/obj/
+## Secrets
+.env
+.env.*
+!.env.example
